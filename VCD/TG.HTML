@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>一个最简单的表单</title>
+</head>
+<body>
+    <form action="http://localhost/welcome3.php/" method="get">
+        <fieldset>
+            <legend align="center">基本信息</legend>
+            名字：<input type="text" name="name"><br>
+            性别：<input type="radio" name="sex" value="male" checked>男性
+            <input type="radio" name="sex" value="female">女性<br><br>
+            超能力：<input type="password" name="super"><br>
+            超能力属性：<input type="checkbox" name="jin" value="金">金
+            <input type="checkbox" name="mu" value="木">木
+            <input type="checkbox" name="shui" value="水">水
+            <input type="checkbox" name="huo" value="火">火
+            <input type="checkbox" name="tu" value="土" checked>土<br><br>
+        </fieldset>
+        <fieldset>
+            <legend align="center">其他信息</legend>
+            技能：<input name="weight" type="text" maxlength="3" value="超级能吃"><br><br>
+            保密协议：<input name="weight" type="text" maxlength="2" value="同意" readonly>
+        </fieldset>
+        <input class="button" type="image" name="yes" src="set-yes-no-symbol-green-check-mark-red-cross-mark-icon-set-isolated-tick-symbols-checklist-signs-approval-badge-green-red-check-mark-icon-white-background_1228591-53.jpg" align="middle" />
+        <input class="button" type="image" name="no" src="set-yes-no-symbol-green-check-mark-red-cross-mark-icon-set-isolated-tick-symbols-checklist-signs-approval-badge-green-red-check-mark-icon-white-background_1228591-54.jpg" onclick="alert('您单击了no按钮')" />
+        <input type="submit" value="提交">
+        <input type="reset" name="reset" value="重置"/>
+        <input type="button" name="button" value="注册新用户" onclick="javascript:alert('注册新用户');">
+        <input type="file" name="file" size="40"><br>
+        <input type="hidden" name="admin" value="我是大笨蛋">
+
+        <select name="course" size="8" multiple>
+            <option value="" disabled>请选择</option>
+            <optgroup label="语言类">
+                <option value="c1" selected>C/C++程序设计</option>
+                <option value="c2">Java程序设计</option>
+            </optgroup>
+            <optgroup label="核心类">
+                <option value="c3">计算机组成原理</option>
+                <option value="c4">计算机网络</option>
+                <option value="c5">数据结构</option>
+            </optgroup>
+        </select>
+    </form>
+</body>
+</html>

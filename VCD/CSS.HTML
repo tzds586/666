@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS选择器示例</title>
+   <style type="text/css">
+        body {
+            background-color: lightgray;
+        }
+
+        p.a1 {
+            color: red;
+        }
+
+        /* 交集选择器 */
+        #id1，
+        .a1 {
+            font-weight: bold;
+        }
+
+        /* 并集选择器 */
+        p .a3 {
+            color: blue;
+        }
+
+        /* 后代选择器 */
+        div>p {
+            font-size: 30px;
+        }
+
+        /* 子元素选择器 */
+        h1+h2 {
+            color: green;
+        }
+
+        /* 相邻兄弟选择器 */
+        h2.h3 {
+            background-color: yellow;
+        }
+
+        /* 普通兄弟选择器 */
+        /* 原代码未写具体样式，保留注释 */
+    </style>
+</head>
+<body>
+    <h1>标题1</h1>
+    <h2>标题2</h2>
+    <h2>标题2</h2>
+    <h2>标题3</h2>
+    <h3>标题4</h3>
+    <h3>标题5</h3>
+    <div>
+        <p class="a1">web编程</p >
+        <p class="a1">我爱学习web编程。</p >
+    </div>
+    <section>
+        <p class="a2" id="id1">web编程。</p >
+    </section>
+    <p class="a1">我真爱学习web编程。</p >
+    <p class="a2" id="id1">我真的爱学web编程。<span class="a3">good!</span></p >
+    <p class="a2" id="id2">我非常爱学web编程。</p >
+</body>
+</html> 
